@@ -1,1 +1,0 @@
-# ABISEK-TIMSINA
